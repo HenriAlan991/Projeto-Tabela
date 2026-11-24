@@ -1,0 +1,87 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+h1{
+    width: fit-content;
+    margin: 0 auto;
+    text-transform: uppercase;
+    text-decoration: underline;
+    padding: 6px;
+}
+:root{
+    --cor: rgb(191, 204, 223);
+    --cor2: rgb(141, 160, 189);
+    --cor3: rgb(43,43,43);
+}
+table{
+    border-collapse: collapse;
+    margin: 30px 20px;
+}
+thead > tr > th{
+    padding: 8px;
+    background-color: var(--cor3);
+    color: white;
+    font-weight: bold;
+}
+#thead-estado{
+    width: 250px;
+}
+thead > tr> th:not(#thead-estado){
+    width: 175px;
+}
+td, th{
+    border: 1px solid black;
+}
+.estado{
+    padding: 8px;
+    font-weight: bold;
+    text-align: left;
+    vertical-align: center;
+}
+.populacao{
+    padding: 8px;
+    padding: 10px;
+    font-weight: bold;
+    text-align: right;
+}
+caption{
+    background-color: rgb(210, 210, 210);
+    border-radius: 12px 12px 0 0;
+    color: black;
+    font-weight: bold;
+    padding: 12px;
+    font-size: 23px;
+}
+.total{
+    font-weight: bold;
+    text-align: left;
+}
+tfoot > tr > td{
+    font-weight: bold;
+    text-align: right;
+    
+    
+}
+tfoot tr, tfoot th{
+    color: white;
+    background-color: var(--cor3);
+}
+.total, .populacao{
+    padding: 8px;
+}
+tbody tr:nth-child(2n) td.estado{
+    background-color: var(--cor);
+}
+tbody tr:nth-child(2n -1) td.populacao{
+    background-color: var(--cor);
+}
+tbody tr:nth-child(2n - 1) td.estado{
+    background-color: var(--cor2);
+}
+
+tbody tr:nth-child(2n) td{
+    background-color: var(--cor2);
+}
+
